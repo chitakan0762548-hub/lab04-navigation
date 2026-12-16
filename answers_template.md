@@ -2,8 +2,7 @@
 
 ชื่อ-สกุล: ชิตากานต์ ไสวศรี
 รหัสนักศึกษา: 67121509
-ลิงก์ repo: [ใส่ลิงก์ GitHub repo ของ Lab L4]
-
+ลิงก์ repo:https://github.com/chitakan0762548-hub/lab04-navigation
 ## Q1 · Story สู่โค้ด
 * **หน้าจอ:**
   * `HomeScreen`: หน้าหลักแสดงรายการ task ทั้งหมดและเป็นจุดเริ่มต้น (Story S1)
