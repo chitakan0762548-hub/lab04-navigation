@@ -11,7 +11,11 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  final _tasks = [Task('Read T4 notes')];
+  final _tasks = [
+    Task('Read T4 notes', done: true),
+    Task('Buy milk'),
+    Task('Practice Navigator.pop'),
+  ];
 
   Future<void> _openAdd() async {
     final task = await Navigator.push(
